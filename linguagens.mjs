@@ -11,9 +11,10 @@ const pega = async (url) => {
 
 // shortcut: lê até 100 repositórios, paginar quando passar disso
 const repos = (await pega(`https://api.github.com/users/${DONO}/repos?per_page=100`)).filter((r) => !r.fork && r.name !== DONO);
+const FORA = ["Shell", "Dockerfile"];
 const soma = {};
 for (const linguagens of await Promise.all(repos.map((r) => pega(r.languages_url))))
-  for (const [nome, bytes] of Object.entries(linguagens)) soma[nome] = (soma[nome] ?? 0) + bytes;
+  for (const [nome, bytes] of Object.entries(linguagens)) if (!FORA.includes(nome)) soma[nome] = (soma[nome] ?? 0) + bytes;
 const lista = Object.entries(soma).sort((a, b) => b[1] - a[1]);
 if (!lista.length) throw new Error("Nenhuma linguagem encontrada.");
 const total = lista.reduce((t, [, b]) => t + b, 0);

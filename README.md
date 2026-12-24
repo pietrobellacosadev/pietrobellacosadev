@@ -47,7 +47,7 @@ Crio aplicações web do começo ao fim: as **telas**, o **servidor** e o **banc
 | **💻 Linguagens** | <img src="https://skillicons.dev/icons?i=ts,js,php,py,html,css" alt="TypeScript, JavaScript, PHP, Python, HTML e CSS" height="40"> |
 | **🎨 Telas** | <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="React, Tailwind CSS e Vite" height="40"> |
 | **⚙️ Servidor** | <img src="https://skillicons.dev/icons?i=workers,fastapi" alt="Cloudflare Workers e FastAPI" height="40"> |
-| **🗄️ Banco de dados** | <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" height="40"> <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"> |
+| **🗄️ Banco de dados** | <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" height="40"> <img src="imagens/mariadb.svg" alt="MariaDB" height="40"> |
 | **☁️ Ferramentas** | <img src="https://skillicons.dev/icons?i=docker,cloudflare,git,github,vscode" alt="Docker, Cloudflare, Git, GitHub e VS Code" height="40"> |
 
 ---
@@ -56,7 +56,7 @@ Crio aplicações web do começo ao fim: as **telas**, o **servidor** e o **banc
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imagens/linguagens-escuro.svg">
-  <img src="imagens/linguagens-claro.svg" alt="Gráfico com todas as linguagens dos meus repositórios públicos" width="760">
+  <img src="imagens/linguagens-claro.svg" alt="Gráfico com as linguagens dos meus repositórios públicos" width="760">
 </picture>
 
 <sub>Soma do código dos meus repositórios públicos. Atualizado toda semana.</sub>
