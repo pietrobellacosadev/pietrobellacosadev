@@ -1,0 +1,23 @@
+name: Atualizar linguagens
+
+on:
+  schedule:
+    - cron: "0 9 * * 1" # toda segunda, às 6h de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node linguagens.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imagens
+          git diff --cached --quiet || (git commit -m "Atualiza o gráfico de linguagens" && git push)
