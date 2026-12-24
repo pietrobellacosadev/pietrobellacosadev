@@ -1,35 +1,66 @@
-<img src="imagens/capa.svg" alt="Pietro Bellacosa, desenvolvedor web" width="100%">
+<img src="imagens/capa.svg" alt="Pietro Bellacosa, desenvolvedor full stack" width="100%">
 
-Crio aplicações web do começo ao fim: telas, servidor e banco de dados. Gosto de transformar um problema do dia a dia em um sistema simples de usar.
+# Olá! 👋 Eu sou Pietro Bellacosa
 
-## Projetos
+**Desenvolvedor full stack** 🇧🇷
 
-| Projeto | O que é | Feito com |
-| --- | --- | --- |
-| [**NEXORA**](https://github.com/pietrobellacosadev/NEXORA) | Inteligência territorial com IA para planejar a expansão da internet nos 645 municípios de São Paulo | TypeScript, React, Python, FastAPI, SQLite, CSS |
-| [**FatecPoll**](https://github.com/pietrobellacosadev/FatecPoll) | Enquetes e avaliação de jogos acadêmicos, com voto por QR Code e gráficos de resultado | PHP, JavaScript, MariaDB, CSS, Docker |
-| [**Não Pode**](https://github.com/pietrobellacosadev/N-o-Pode) | Jogo de cartas: faça a equipe acertar a palavra sem falar as proibidas. [Jogar agora](https://pietrobellacosadev.github.io/N-o-Pode/) | JavaScript, HTML, CSS |
-| [**Família Bellacosa**](https://github.com/pietrobellacosadev/Familia-Bellacosa) | Site de uma produção artesanal de alimentos, com pedido pelo WhatsApp. [Ver o site](https://pietrobellacosadev.github.io/Familia-Bellacosa/) | JavaScript, HTML, CSS |
+Crio aplicações web do começo ao fim: as **telas**, o **servidor** e o **banco de dados**. Gosto de pegar um problema real, como a agenda de uma barbearia ou a votação de uma feira de jogos, e transformar em um sistema simples de usar.
 
-## Linguagens
+---
+
+## 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="45%"><a href="https://github.com/pietrobellacosadev/Guerreiro-Barbershop"><img src="imagens/guerreiro.webp" alt="Página inicial da Guerreiro Barbershop"></a></td>
+    <td>
+      <h3><a href="https://github.com/pietrobellacosadev/Guerreiro-Barbershop">💈 Guerreiro Barbershop</a></h3>
+      <p>Site e sistema de agendamento para barbearias. O cliente reserva pelo celular, a recepção confirma e o dono acompanha os resultados. Tem entrada por código, lembrete por notificação e funciona como aplicativo.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Tailwind CSS</code> <code>Hono</code> <code>Cloudflare Workers</code> <code>D1</code></p>
+      <p><a href="https://agenda.guerreiro-barbershop.workers.dev"><b>Abrir o site →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/pietrobellacosadev/NEXORA"><img src="imagens/nexora.webp" alt="Mapa de municípios do NEXORA"></a></td>
+    <td>
+      <h3><a href="https://github.com/pietrobellacosadev/NEXORA">🛰️ NEXORA</a></h3>
+      <p>Inteligência territorial com agentes de IA para planejar a expansão da internet nos 645 municípios de São Paulo, comparando potencial de mercado e impacto social.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Leaflet</code> <code>Python</code> <code>FastAPI</code> <code>SQLite</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/pietrobellacosadev/FatecPoll"><img src="imagens/fatecpoll.webp" alt="Tela de compartilhar enquete do FatecPoll, com QR Code"></a></td>
+    <td>
+      <h3><a href="https://github.com/pietrobellacosadev/FatecPoll">🗳️ FatecPoll</a></h3>
+      <p>Enquetes e avaliação de jogos acadêmicos. O público vota pelo QR Code, sem criar conta, e os professores veem rankings e gráficos.</p>
+      <p><code>PHP</code> <code>JavaScript</code> <code>MariaDB</code> <code>CSS</code> <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tecnologias
+
+| Área | O que uso |
+| --- | --- |
+| **💻 Linguagens** | <img src="https://skillicons.dev/icons?i=ts,js,php,py,html,css" alt="TypeScript, JavaScript, PHP, Python, HTML e CSS" height="40"> |
+| **🎨 Telas** | <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="React, Tailwind CSS e Vite" height="40"> |
+| **⚙️ Servidor** | <img src="https://skillicons.dev/icons?i=workers,fastapi" alt="Cloudflare Workers e FastAPI" height="40"> |
+| **🗄️ Banco de dados** | <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" height="40"> <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"> |
+| **☁️ Ferramentas** | <img src="https://skillicons.dev/icons?i=docker,cloudflare,git,github,vscode" alt="Docker, Cloudflare, Git, GitHub e VS Code" height="40"> |
+
+---
+
+## 📊 Linguagens que mais uso
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imagens/linguagens-escuro.svg">
   <img src="imagens/linguagens-claro.svg" alt="Gráfico com todas as linguagens dos meus repositórios públicos" width="760">
 </picture>
 
-<sub>Soma do código de todos os repositórios públicos. Atualizado toda semana.</sub>
+<sub>Soma do código dos meus repositórios públicos. Atualizado toda semana.</sub>
 
-## Ferramentas
+---
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?logo=tailwindcss&logoColor=38BDF8)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
+⭐ **Obrigado pela visita!** Fique à vontade para explorar os projetos.
